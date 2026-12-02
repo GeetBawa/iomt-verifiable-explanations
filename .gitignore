@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Datasets are not redistributed (see data/README.md)
+data/*
+!data/README.md
+# Large or regenerable intermediate files
+results/*.pkl
+results/*.npz

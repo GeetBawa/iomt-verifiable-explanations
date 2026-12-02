@@ -1,0 +1,27 @@
+dataset,tamper,A,B,C
+WUSTL-EHMS-2020,T1 flip/suppress alert,1.0,1.0,1.0
+WUSTL-EHMS-2020,T2 alter explanation,0.0,1.0,1.0
+WUSTL-EHMS-2020,T3 model swap (outputs regenerated),0.983,1.0,1.0
+WUSTL-EHMS-2020,T4 silent model-file replacement,0.0,0.0,1.0
+WUSTL-EHMS-2020,"T5a ledger edit, hash untouched",1.0,1.0,1.0
+WUSTL-EHMS-2020,"T5b ledger edit, block hash recomputed",1.0,1.0,1.0
+WUSTL-EHMS-2020,"T5c suffix rewritten, no validator keys",1.0,1.0,1.0
+WUSTL-EHMS-2020,"T5d suffix rewritten, f=1 key compromised",1.0,1.0,1.0
+WUSTL-EHMS-2020,"T5e suffix rewritten, quorum keys compromised",0.0,0.0,0.0
+WUSTL-EHMS-2020,T6 delete stored alert,1.0,1.0,1.0
+WUSTL-EHMS-2020,T7 forged (never anchored) alert,1.0,1.0,1.0
+WUSTL-EHMS-2020,Untampered records (false alarms),0.0,0.0,0.0
+WUSTL-EHMS-2020,Untampered chain verifies,0.0,0.0,0.0
+ECU-IoHT,T1 flip/suppress alert,1.0,1.0,1.0
+ECU-IoHT,T2 alter explanation,0.0,1.0,1.0
+ECU-IoHT,T3 model swap (outputs regenerated),1.0,1.0,1.0
+ECU-IoHT,T4 silent model-file replacement,0.0,0.0,1.0
+ECU-IoHT,"T5a ledger edit, hash untouched",1.0,1.0,1.0
+ECU-IoHT,"T5b ledger edit, block hash recomputed",1.0,1.0,1.0
+ECU-IoHT,"T5c suffix rewritten, no validator keys",1.0,1.0,1.0
+ECU-IoHT,"T5d suffix rewritten, f=1 key compromised",1.0,1.0,1.0
+ECU-IoHT,"T5e suffix rewritten, quorum keys compromised",0.0,0.0,0.0
+ECU-IoHT,T6 delete stored alert,1.0,1.0,1.0
+ECU-IoHT,T7 forged (never anchored) alert,1.0,1.0,1.0
+ECU-IoHT,Untampered records (false alarms),0.0,0.0,0.0
+ECU-IoHT,Untampered chain verifies,0.0,0.0,0.0

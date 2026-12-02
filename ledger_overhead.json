@@ -1,0 +1,346 @@
+{
+ "WUSTL-EHMS-2020": {
+  "micro": [
+   {
+    "scheme": "A",
+    "leaf_hash_us": 3.478246899999249,
+    "anchor_view_bytes": 75
+   },
+   {
+    "scheme": "B",
+    "leaf_hash_us": 10.21343300000126,
+    "anchor_view_bytes": 348
+   },
+   {
+    "scheme": "C",
+    "leaf_hash_us": 11.154518799997959,
+    "anchor_view_bytes": 428
+   }
+  ],
+  "offchain_record_bytes": 428,
+  "seal": [
+   {
+    "batch": 1,
+    "seal_seq_ms": 0.016998500029785646,
+    "seal_parallel_ms": 0.009424250045242388,
+    "onchain_bytes_block": 568,
+    "onchain_bytes_per_alert": 568.8333333333334,
+    "proof_bytes": 0,
+    "verify_record_us": 11.022115999935522,
+    "latency_ms_L1": 3.0094242500452424,
+    "throughput_alerts_s_L1": 332.28947363767884,
+    "latency_ms_L10": 30.009424250045242,
+    "throughput_alerts_s_L10": 33.32286523286072,
+    "latency_ms_L50": 150.00942425004524,
+    "throughput_alerts_s_L50": 6.666247837423444
+   },
+   {
+    "batch": 5,
+    "seal_seq_ms": 0.04558099999485421,
+    "seal_parallel_ms": 0.02570712499050387,
+    "onchain_bytes_block": 605,
+    "onchain_bytes_per_alert": 121.1,
+    "proof_bytes": 96,
+    "verify_record_us": 13.902286000075037,
+    "latency_ms_L1": 3.025707124990504,
+    "throughput_alerts_s_L1": 1652.5062715763318,
+    "latency_ms_L10": 30.025707124990504,
+    "throughput_alerts_s_L10": 166.5239715816212,
+    "latency_ms_L50": 150.0257071249905,
+    "throughput_alerts_s_L50": 33.32762161776957
+   },
+   {
+    "batch": 10,
+    "seal_seq_ms": 0.06117600000266066,
+    "seal_parallel_ms": 0.03317212500775213,
+    "onchain_bytes_block": 662,
+    "onchain_bytes_per_alert": 66.23333333333333,
+    "proof_bytes": 128,
+    "verify_record_us": 14.051102000053106,
+    "latency_ms_L1": 3.033172125007752,
+    "throughput_alerts_s_L1": 3296.8785112959727,
+    "latency_ms_L10": 30.033172125007752,
+    "throughput_alerts_s_L10": 332.96516126823946,
+    "latency_ms_L50": 150.03317212500775,
+    "throughput_alerts_s_L50": 66.65192675969014
+   },
+   {
+    "batch": 25,
+    "seal_seq_ms": 0.11347299999897587,
+    "seal_parallel_ms": 0.06060699999466124,
+    "onchain_bytes_block": 829,
+    "onchain_bytes_per_alert": 33.193333333333335,
+    "proof_bytes": 160,
+    "verify_record_us": 14.672730000029333,
+    "latency_ms_L1": 3.0606069999946612,
+    "throughput_alerts_s_L1": 8168.31432459104,
+    "latency_ms_L10": 30.06060699999466,
+    "throughput_alerts_s_L10": 831.6531998174369,
+    "latency_ms_L50": 150.06060699999466,
+    "throughput_alerts_s_L50": 166.5993527535237
+   },
+   {
+    "batch": 50,
+    "seal_seq_ms": 0.19921399999134337,
+    "seal_parallel_ms": 0.10374162498294481,
+    "onchain_bytes_block": 1109,
+    "onchain_bytes_per_alert": 22.18,
+    "proof_bytes": 192,
+    "verify_record_us": 15.053459999990082,
+    "latency_ms_L1": 3.103741624982945,
+    "throughput_alerts_s_L1": 16109.588374732948,
+    "latency_ms_L10": 30.103741624982945,
+    "throughput_alerts_s_L10": 1660.923104605218,
+    "latency_ms_L50": 150.10374162498294,
+    "throughput_alerts_s_L50": 333.10295572057953
+   },
+   {
+    "batch": 100,
+    "seal_seq_ms": 0.3483374999859734,
+    "seal_parallel_ms": 0.1856017499903828,
+    "onchain_bytes_block": 1768,
+    "onchain_bytes_per_alert": 17.683333333333334,
+    "proof_bytes": 224,
+    "verify_record_us": 14.867235999986406,
+    "latency_ms_L1": 3.185601749990383,
+    "throughput_alerts_s_L1": 31391.243428436053,
+    "latency_ms_L10": 30.185601749990383,
+    "throughput_alerts_s_L10": 3312.8377174071697,
+    "latency_ms_L50": 150.18560174999038,
+    "throughput_alerts_s_L50": 665.842789420434
+   },
+   {
+    "batch": 250,
+    "seal_seq_ms": 0.8725959999651423,
+    "seal_parallel_ms": 0.4627678749713482,
+    "onchain_bytes_block": 3743,
+    "onchain_bytes_per_alert": 14.973333333333334,
+    "proof_bytes": 256,
+    "verify_record_us": 16.590366000059475,
+    "latency_ms_L1": 3.462767874971348,
+    "throughput_alerts_s_L1": 72196.58060448784,
+    "latency_ms_L10": 30.462767874971348,
+    "throughput_alerts_s_L10": 8206.739486906692,
+    "latency_ms_L50": 150.46276787497135,
+    "throughput_alerts_s_L50": 1661.5406158667784
+   },
+   {
+    "batch": 500,
+    "seal_seq_ms": 1.6885109999975612,
+    "seal_parallel_ms": 0.8951013749793901,
+    "onchain_bytes_block": 7035,
+    "onchain_bytes_per_alert": 14.07,
+    "proof_bytes": 288,
+    "verify_record_us": 26.466889999937848,
+    "latency_ms_L1": 3.89510137497939,
+    "throughput_alerts_s_L1": 128366.36376444646,
+    "latency_ms_L10": 30.89510137497939,
+    "throughput_alerts_s_L10": 16183.795415700706,
+    "latency_ms_L50": 150.8951013749794,
+    "throughput_alerts_s_L50": 3313.5601848166248
+   }
+  ],
+  "chain_verify": [
+   {
+    "blocks": 10,
+    "alerts": 100,
+    "verify_chain_s": 0.00024970800001256066,
+    "ok": true,
+    "chain_bytes": 6887
+   },
+   {
+    "blocks": 100,
+    "alerts": 1000,
+    "verify_chain_s": 0.0016670489999910387,
+    "ok": true,
+    "chain_bytes": 64669
+   },
+   {
+    "blocks": 1000,
+    "alerts": 10000,
+    "verify_chain_s": 0.012140684999963014,
+    "ok": true,
+    "chain_bytes": 653271
+   },
+   {
+    "blocks": 5000,
+    "alerts": 50000,
+    "verify_chain_s": 0.06449683900001446,
+    "ok": true,
+    "chain_bytes": 3317271
+   }
+  ]
+ },
+ "ECU-IoHT": {
+  "micro": [
+   {
+    "scheme": "A",
+    "leaf_hash_us": 3.516022258063532,
+    "anchor_view_bytes": 74
+   },
+   {
+    "scheme": "B",
+    "leaf_hash_us": 7.155181451616221,
+    "anchor_view_bytes": 237
+   },
+   {
+    "scheme": "C",
+    "leaf_hash_us": 7.731982258062984,
+    "anchor_view_bytes": 317
+   }
+  ],
+  "offchain_record_bytes": 317,
+  "seal": [
+   {
+    "batch": 1,
+    "seal_seq_ms": 0.01500099997997495,
+    "seal_parallel_ms": 0.008271249974711736,
+    "onchain_bytes_block": 568,
+    "onchain_bytes_per_alert": 568.8333333333334,
+    "proof_bytes": 0,
+    "verify_record_us": 8.975178000014239,
+    "latency_ms_L1": 3.0082712499747117,
+    "throughput_alerts_s_L1": 332.41683242772945,
+    "latency_ms_L10": 30.00827124997471,
+    "throughput_alerts_s_L10": 33.3241455887214,
+    "latency_ms_L50": 150.0082712499747,
+    "throughput_alerts_s_L50": 6.6662990758262515
+   },
+   {
+    "batch": 5,
+    "seal_seq_ms": 0.040835499987679214,
+    "seal_parallel_ms": 0.02210162499238777,
+    "onchain_bytes_block": 605,
+    "onchain_bytes_per_alert": 121.1,
+    "proof_bytes": 96,
+    "verify_record_us": 10.636928000053558,
+    "latency_ms_L1": 3.0221016249923878,
+    "throughput_alerts_s_L1": 1654.477784152144,
+    "latency_ms_L10": 30.022101624992388,
+    "throughput_alerts_s_L10": 166.54397025415665,
+    "latency_ms_L50": 150.0221016249924,
+    "throughput_alerts_s_L50": 33.32842258468297
+   },
+   {
+    "batch": 10,
+    "seal_seq_ms": 0.058318499981169225,
+    "seal_parallel_ms": 0.0313529999829143,
+    "onchain_bytes_block": 662,
+    "onchain_bytes_per_alert": 66.23333333333333,
+    "proof_bytes": 128,
+    "verify_record_us": 11.235211999974126,
+    "latency_ms_L1": 3.0313529999829143,
+    "throughput_alerts_s_L1": 3298.856979063924,
+    "latency_ms_L10": 30.031352999982914,
+    "throughput_alerts_s_L10": 332.9853303647588,
+    "latency_ms_L50": 150.03135299998291,
+    "throughput_alerts_s_L50": 66.65273491202295
+   },
+   {
+    "batch": 25,
+    "seal_seq_ms": 0.11039099999266,
+    "seal_parallel_ms": 0.058566374995905335,
+    "onchain_bytes_block": 829,
+    "onchain_bytes_per_alert": 33.193333333333335,
+    "proof_bytes": 160,
+    "verify_record_us": 12.06687800004147,
+    "latency_ms_L1": 3.0585663749959053,
+    "throughput_alerts_s_L1": 8173.764089077017,
+    "latency_ms_L10": 30.058566374995905,
+    "throughput_alerts_s_L10": 831.7096593401124,
+    "latency_ms_L50": 150.0585663749959,
+    "throughput_alerts_s_L50": 166.60161831431253
+   },
+   {
+    "batch": 50,
+    "seal_seq_ms": 0.19678350000162936,
+    "seal_parallel_ms": 0.10068487500802803,
+    "onchain_bytes_block": 1109,
+    "onchain_bytes_per_alert": 22.18,
+    "proof_bytes": 192,
+    "verify_record_us": 13.092389999997067,
+    "latency_ms_L1": 3.100684875008028,
+    "throughput_alerts_s_L1": 16125.469699616135,
+    "latency_ms_L10": 30.100684875008028,
+    "throughput_alerts_s_L10": 1661.091772749462,
+    "latency_ms_L50": 150.10068487500803,
+    "throughput_alerts_s_L50": 333.1097392502642
+   },
+   {
+    "batch": 100,
+    "seal_seq_ms": 0.3411354999798277,
+    "seal_parallel_ms": 0.17938074999079845,
+    "onchain_bytes_block": 1768,
+    "onchain_bytes_per_alert": 17.683333333333334,
+    "proof_bytes": 224,
+    "verify_record_us": 12.244102000067869,
+    "latency_ms_L1": 3.1793807499907984,
+    "throughput_alerts_s_L1": 31452.665743255006,
+    "latency_ms_L10": 30.1793807499908,
+    "throughput_alerts_s_L10": 3313.520606284491,
+    "latency_ms_L50": 150.1793807499908,
+    "throughput_alerts_s_L50": 665.8703711561691
+   },
+   {
+    "batch": 250,
+    "seal_seq_ms": 0.6772069999954056,
+    "seal_parallel_ms": 0.3526433750167257,
+    "onchain_bytes_block": 3743,
+    "onchain_bytes_per_alert": 14.973333333333334,
+    "proof_bytes": 256,
+    "verify_record_us": 11.410619999992377,
+    "latency_ms_L1": 3.3526433750167257,
+    "throughput_alerts_s_L1": 74568.02649006854,
+    "latency_ms_L10": 30.352643375016726,
+    "throughput_alerts_s_L10": 8236.514919348841,
+    "latency_ms_L50": 150.35264337501673,
+    "throughput_alerts_s_L50": 1662.757596994408
+   },
+   {
+    "batch": 500,
+    "seal_seq_ms": 1.3164545000279304,
+    "seal_parallel_ms": 0.6959213750477033,
+    "onchain_bytes_block": 7035,
+    "onchain_bytes_per_alert": 14.07,
+    "proof_bytes": 288,
+    "verify_record_us": 12.36318599990227,
+    "latency_ms_L1": 3.6959213750477033,
+    "throughput_alerts_s_L1": 135284.26318147703,
+    "latency_ms_L10": 30.695921375047703,
+    "throughput_alerts_s_L10": 16288.808988364271,
+    "latency_ms_L50": 150.6959213750477,
+    "throughput_alerts_s_L50": 3317.939831666806
+   }
+  ],
+  "chain_verify": [
+   {
+    "blocks": 10,
+    "alerts": 100,
+    "verify_chain_s": 0.00010264099995538345,
+    "ok": true,
+    "chain_bytes": 6887
+   },
+   {
+    "blocks": 100,
+    "alerts": 1000,
+    "verify_chain_s": 0.0013415340000051401,
+    "ok": true,
+    "chain_bytes": 64669
+   },
+   {
+    "blocks": 1000,
+    "alerts": 10000,
+    "verify_chain_s": 0.011854493999976512,
+    "ok": true,
+    "chain_bytes": 653271
+   },
+   {
+    "blocks": 5000,
+    "alerts": 50000,
+    "verify_chain_s": 0.06254069300001674,
+    "ok": true,
+    "chain_bytes": 3317271
+   }
+  ]
+ }
+}

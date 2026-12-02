@@ -1,0 +1,7 @@
+dataset,protocol,n_train,n_test,median_nn,p90_nn,frac_exact_twin
+WUSTL-EHMS-2020,P2 random,13054,3264,0.2784,0.6876,0.0
+WUSTL-EHMS-2020,P4 blocked,12632,3270,0.6794,1.2904,0.0
+ECU-IoHT,P2 random,88965,22242,0.0,0.0,0.9545
+ECU-IoHT,P3 random+dedup,4642,1161,0.0004,0.0066,0.0
+ECU-IoHT,P4 blocked,86071,22250,0.0,0.0072,0.842
+ECU-IoHT,P5 blocked+dedup (controlled),4490,1170,0.0014,0.1678,0.0

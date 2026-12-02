@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Verifiable explanations for attack detection in healthcare IoT: code and results"
+abstract: "Code, results and figures for a leakage-controlled evaluation of explainable attack detection on WUSTL-EHMS-2020 and ECU-IoHT, and for a simulated Merkle-batched permissioned ledger that anchors alerts, Shapley explanations and model fingerprints."
+authors:
+  - family-names: Bawa
+    given-names: Geet
+    email: geetbawa_mca@yahoo.co.in
+    affiliation: "School of Computer Science, Khalsa University, Amritsar, Punjab, India; Department of Computer Applications, CT University, Ludhiana, Punjab, India"
+  - family-names: Kumar
+    given-names: Rakesh
+    affiliation: "School of Computer Science, Khalsa University, Amritsar, Punjab, India"
+version: 1.0.0
+date-released: "2026-12-01"
+license: MIT
+keywords:
+  - healthcare IoT
+  - intrusion detection
+  - explainable AI
+  - Shapley values
+  - blockchain
+  - data leakage
